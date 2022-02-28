@@ -1,0 +1,1 @@
+Want to make a change? Open an [issue](https://github.com/willtheorangeguy/PyWorkout/issues)! Make sure you read the [`CONTRIBUTING`](https://github.com/willtheorangeguy/PyWorkout/blob/main/CONTRIBUTING.md) guidelines. 
