@@ -1,6 +1,5 @@
-# PyWorkout Documentation
+This wiki includes all of the documentation for PyWorkout.
 
-This wiki includes all of the docs for PyWorkout.
 ```
 ├── Wiki
 |   ├── Usage
