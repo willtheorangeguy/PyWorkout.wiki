@@ -1,5 +1,3 @@
-# PyWorkout Usage
-
 To install PyWorkout, you can either use an executable package (Windows), or run the scripts through Python (Windows, macOS, Linux).
 
 ## Executable Package 
