@@ -7,3 +7,4 @@ This wiki includes all of the documentation for PyWorkout.
 |   └── Commands
 ```
 
+Access the pages by clicking the **Page** sidebar on the right. 
